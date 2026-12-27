@@ -64,7 +64,7 @@ I’m open to collaborating on:
 ### 📊 Professional Highlights
 
 ✔ Built **25+ Data Science & AI Projects**  
-✔ Built **15+ Full Stack & Automation Projects**  
+✔ Built **15+ Full Stack Projects**  
 ✔ Developed **end-to-end ML systems with deployment**  
 ✔ Experience in **LLM applications & AI product development**
 
