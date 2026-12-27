@@ -19,7 +19,7 @@ https://vrsaifoundation.pythonanywhere.com/
 ### 🔬 Current Research & Focus Areas
 
 - **Generative AI & LLM Applications**
-- **NVIDIA Isaac sim/USD/lab, Edge AI, Metropolis, Riva**
+- **NVIDIA Isaac sim/kit-app/lab, Edge AI, Metropolis, Riva**
 - **Deep Learning** (TensorFlow / PyTorch)
 - **Computer Vision & CVML**
 - **Machine Learning Systems**
