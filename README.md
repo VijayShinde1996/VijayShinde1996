@@ -1,6 +1,6 @@
 # 👋 Hi there! I'm Vijay R. Shinde
 
-💡 **Data Scientist | Generative AI Researcher | Applied ML Engineer**
+💡 **Data Scientist | Generative AI Researcher | Applied ML Engineer | NVIDIA Omniverse **
 
 I specialize in building **AI-powered applications, machine learning systems, and Generative AI solutions** with real-world deployment. My work focuses on **LLMs, NLP, Computer Vision, and end-to-end AI product development.**
 
@@ -19,10 +19,10 @@ https://vrsaifoundation.pythonanywhere.com/
 ### 🔬 Current Research & Focus Areas
 
 - **Generative AI & LLM Applications**
-- **Machine Learning Systems**
+- **NVIDIA Isaac sim/USD/lab, Edge AI, Metropolis, Riva**
 - **Deep Learning** (TensorFlow / PyTorch)
 - **Computer Vision & CVML**
-- **NVIDIA Isaac sim/lab, Edge AI, Metropolis, Riva**
+- **Machine Learning Systems**
 - **Digital Twin Developement**
 - **Geospatial AI & GIS Analytics**
 
@@ -33,19 +33,18 @@ https://vrsaifoundation.pythonanywhere.com/
 | Domain | Technologies |
 |------|-------------|
 | **Data Science & AI** | Machine Learning, Deep Learning, Computer Vision (CVML), NLP, LLMs, Generative AI |
-| **Programming Languages** | Python (Flask, FastAPI), R (R Shiny), SQL |
-| **AI & ML Frameworks** | Scikit-learn, TensorFlow, PyTorch, Hugging Face, LangChain |
+| **AI & ML Frameworks** | Hugging Face, LangChain, Unsloth, TensorFlow, PyTorch, Scikit-learn |
+| **NVIDIA Omniverse** | Isaac-sim/kit-app/Lab, VSS Blueprints, Edge AI, Robotic Simulation, Synthetic DataGen, Extension Development |
 | **Data Processing** | Pandas, PySpark, NumPy, SciPy |
 | **Databases** | MongoDB, Vector Databases (FAISS), SQL Databases |
-| **Full Stack Development** | React, Next.js, React Native (Android Apps), HTML, CSS, JavaScript, Figma |
+| **Full Stack Development** | Python, React, Next.js, React Native (Android Apps), HTML, CSS, JavaScript, Java Springboot, Figma |
 | **API Development & Testing** | REST APIs, Postman, Thunder Client, Bruno |
 | **Business Intelligence** | Power BI, Tableau |
 | **Enterprise Platforms** | Microsoft Power Platform (Power Apps, Power BI, Power Automate, Copilot Agents) |
 | **Cloud & Data Platforms** | Databricks, AWS, Azure |
 | **Deployment & DevOps** | CI/CD, GitHub Actions, Docker, Kubernetes, Heroku, Vercel, Netlify, On-Prem Servers |
-| **NVIDIA & AI** | Isaac sim/lab, Edge AI, Metropolis, Riva |
 | **Geospatial & GIS** | ArcGIS Pro (Geo-referencing, Lat-Long Extraction, GeoJSON Creation, Indoor Mapping), QGIS |
-| **Engineering Design Tools** | AutoCAD, CATIA |
+| **Engineering Design & Simulation Tools** | AutoCAD, CATIA, Automation & Ext. Dev. (Revit, Creo PTC, Flexsim) |
 
 ---
 
@@ -54,10 +53,9 @@ https://vrsaifoundation.pythonanywhere.com/
 I’m open to collaborating on:
 
 - **Generative AI & LLM Applications**
+- **NVIDIA Omniverse & AI Frameworks**
+- **Deep Learning & NLP**
 - **Machine Learning Research**
-- **NLP & Deep Learning**
-- **AI-powered Products**
-- **NVIDIA Ppwered Product Integrations**
 - **GIS & Geospatial AI**
 - **Research Publications**
 
@@ -65,7 +63,8 @@ I’m open to collaborating on:
 
 ### 📊 Professional Highlights
 
-✔ Built **50+ Data Science & AI Projects**  
+✔ Built **25+ Data Science & AI Projects**  
+✔ Built **15+ Full Stack & Automation Projects**  
 ✔ Developed **end-to-end ML systems with deployment**  
 ✔ Experience in **LLM applications & AI product development**
 
